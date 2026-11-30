@@ -6,11 +6,7 @@ início
     se não abre(f1, nome) então
         retorne FALSO
     fim se
-    se não cria("temp") então
-        fecha(f1)
-        retorne FALSO
-    fim se
-    se não abre(f2, "temp") então
+    se não cria(f2, "temp") então
         fecha(f1)
         retorne FALSO
     fim se
