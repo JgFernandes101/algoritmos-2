@@ -6,8 +6,7 @@ var
 início
     se abre(s1, arq) então
         se abre(s2, arq2) então
-            cria(arqF)
-            se abre(s3, arqF) então
+            se cria(s3, arqF) então
                 tem1 <- não fds(s1)
                 tem2 <- não fds(s2)
                 se tem1 então
