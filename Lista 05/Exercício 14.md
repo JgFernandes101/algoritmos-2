@@ -1,5 +1,5 @@
 tipos
-    vet: vetor [0..3000] de inteiro
+    vet = vetor [0..3000] de inteiro
 
 função mediana(nome: string): real
 var
