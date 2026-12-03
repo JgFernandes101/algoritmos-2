@@ -1,7 +1,7 @@
 const
     K = 7
 tipos
-    vet: vetor [1..K] de real
+    vet = vetor [1..K] de real
 
 função sétimoMaior(nome: string): real
 var
